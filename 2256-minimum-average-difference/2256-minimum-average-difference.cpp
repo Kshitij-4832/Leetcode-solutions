@@ -31,12 +31,6 @@ public:
             l--;
             k++;
         }
-       /* sort(indices.begin(), indices.end());
-        for (int i = 0; i < n; i++) {
-            if (indices[i] == index) {
-                return i;
-            }
-        }*/
         return index;
     }
 };

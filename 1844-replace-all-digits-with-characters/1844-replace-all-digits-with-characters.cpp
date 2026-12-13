@@ -10,9 +10,7 @@ public:
                 res.push_back(s[i]);
             } else {
                 int m = s[i]-48;
-                for (int j = 0; j < m; j++) {
-                    ch++;
-                }
+                ch =ch+m;
                 res.push_back(ch);
             }
         }

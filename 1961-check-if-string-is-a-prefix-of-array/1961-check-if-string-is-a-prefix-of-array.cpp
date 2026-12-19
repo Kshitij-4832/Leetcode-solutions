@@ -4,7 +4,7 @@ public:
         int n = words.size();
         string word;
         for(int i = 0;i<n;i++){
-            word = word+words[i];
+            word += words[i].substr(0,words[i].length());
             if(word==s){
                 return true;
             }

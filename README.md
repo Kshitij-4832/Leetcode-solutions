@@ -818,6 +818,7 @@
 | [0107-binary-tree-level-order-traversal-ii](https://github.com/Kshitij-4832/Leetcode-solutions/tree/master/0107-binary-tree-level-order-traversal-ii) |
 | [0144-binary-tree-preorder-traversal](https://github.com/Kshitij-4832/Leetcode-solutions/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/Kshitij-4832/Leetcode-solutions/tree/master/0145-binary-tree-postorder-traversal) |
+| [0543-diameter-of-binary-tree](https://github.com/Kshitij-4832/Leetcode-solutions/tree/master/0543-diameter-of-binary-tree) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -836,6 +837,7 @@
 | [0107-binary-tree-level-order-traversal-ii](https://github.com/Kshitij-4832/Leetcode-solutions/tree/master/0107-binary-tree-level-order-traversal-ii) |
 | [0144-binary-tree-preorder-traversal](https://github.com/Kshitij-4832/Leetcode-solutions/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/Kshitij-4832/Leetcode-solutions/tree/master/0145-binary-tree-postorder-traversal) |
+| [0543-diameter-of-binary-tree](https://github.com/Kshitij-4832/Leetcode-solutions/tree/master/0543-diameter-of-binary-tree) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -843,6 +845,7 @@
 | [0104-maximum-depth-of-binary-tree](https://github.com/Kshitij-4832/Leetcode-solutions/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0144-binary-tree-preorder-traversal](https://github.com/Kshitij-4832/Leetcode-solutions/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/Kshitij-4832/Leetcode-solutions/tree/master/0145-binary-tree-postorder-traversal) |
+| [0543-diameter-of-binary-tree](https://github.com/Kshitij-4832/Leetcode-solutions/tree/master/0543-diameter-of-binary-tree) |
 | [1267-count-servers-that-communicate](https://github.com/Kshitij-4832/Leetcode-solutions/tree/master/1267-count-servers-that-communicate) |
 ## Bucket Sort
 |  |
@@ -862,4 +865,8 @@
 |  |
 | ------- |
 | [1267-count-servers-that-communicate](https://github.com/Kshitij-4832/Leetcode-solutions/tree/master/1267-count-servers-that-communicate) |
+## DP on Trees
+|  |
+| ------- |
+| [0543-diameter-of-binary-tree](https://github.com/Kshitij-4832/Leetcode-solutions/tree/master/0543-diameter-of-binary-tree) |
 <!---LeetCode Topics End-->

@@ -826,6 +826,7 @@
 | [0145-binary-tree-postorder-traversal](https://github.com/Kshitij-4832/Leetcode-solutions/tree/master/0145-binary-tree-postorder-traversal) |
 | [0226-invert-binary-tree](https://github.com/Kshitij-4832/Leetcode-solutions/tree/master/0226-invert-binary-tree) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/Kshitij-4832/Leetcode-solutions/tree/master/0230-kth-smallest-element-in-a-bst) |
+| [0513-find-bottom-left-tree-value](https://github.com/Kshitij-4832/Leetcode-solutions/tree/master/0513-find-bottom-left-tree-value) |
 | [0543-diameter-of-binary-tree](https://github.com/Kshitij-4832/Leetcode-solutions/tree/master/0543-diameter-of-binary-tree) |
 ## Breadth-First Search
 |  |
@@ -836,6 +837,7 @@
 | [0107-binary-tree-level-order-traversal-ii](https://github.com/Kshitij-4832/Leetcode-solutions/tree/master/0107-binary-tree-level-order-traversal-ii) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/Kshitij-4832/Leetcode-solutions/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0226-invert-binary-tree](https://github.com/Kshitij-4832/Leetcode-solutions/tree/master/0226-invert-binary-tree) |
+| [0513-find-bottom-left-tree-value](https://github.com/Kshitij-4832/Leetcode-solutions/tree/master/0513-find-bottom-left-tree-value) |
 | [1267-count-servers-that-communicate](https://github.com/Kshitij-4832/Leetcode-solutions/tree/master/1267-count-servers-that-communicate) |
 ## Binary Tree
 |  |
@@ -850,6 +852,7 @@
 | [0145-binary-tree-postorder-traversal](https://github.com/Kshitij-4832/Leetcode-solutions/tree/master/0145-binary-tree-postorder-traversal) |
 | [0226-invert-binary-tree](https://github.com/Kshitij-4832/Leetcode-solutions/tree/master/0226-invert-binary-tree) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/Kshitij-4832/Leetcode-solutions/tree/master/0230-kth-smallest-element-in-a-bst) |
+| [0513-find-bottom-left-tree-value](https://github.com/Kshitij-4832/Leetcode-solutions/tree/master/0513-find-bottom-left-tree-value) |
 | [0543-diameter-of-binary-tree](https://github.com/Kshitij-4832/Leetcode-solutions/tree/master/0543-diameter-of-binary-tree) |
 ## Depth-First Search
 |  |
@@ -861,6 +864,7 @@
 | [0145-binary-tree-postorder-traversal](https://github.com/Kshitij-4832/Leetcode-solutions/tree/master/0145-binary-tree-postorder-traversal) |
 | [0226-invert-binary-tree](https://github.com/Kshitij-4832/Leetcode-solutions/tree/master/0226-invert-binary-tree) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/Kshitij-4832/Leetcode-solutions/tree/master/0230-kth-smallest-element-in-a-bst) |
+| [0513-find-bottom-left-tree-value](https://github.com/Kshitij-4832/Leetcode-solutions/tree/master/0513-find-bottom-left-tree-value) |
 | [0543-diameter-of-binary-tree](https://github.com/Kshitij-4832/Leetcode-solutions/tree/master/0543-diameter-of-binary-tree) |
 | [1267-count-servers-that-communicate](https://github.com/Kshitij-4832/Leetcode-solutions/tree/master/1267-count-servers-that-communicate) |
 ## Bucket Sort

@@ -269,6 +269,7 @@
 | [3871-count-commas-in-range-ii](https://github.com/Kshitij-4832/Leetcode-solutions/tree/master/3871-count-commas-in-range-ii) |
 | [3875-construct-uniform-parity-array-i](https://github.com/Kshitij-4832/Leetcode-solutions/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/Kshitij-4832/Leetcode-solutions/tree/master/3876-construct-uniform-parity-array-ii) |
+| [3894-traffic-signal-color](https://github.com/Kshitij-4832/Leetcode-solutions/tree/master/3894-traffic-signal-color) |
 ## Sorting
 |  |
 | ------- |
@@ -338,6 +339,7 @@
 | [3498-reverse-degree-of-a-string](https://github.com/Kshitij-4832/Leetcode-solutions/tree/master/3498-reverse-degree-of-a-string) |
 | [3612-process-string-with-special-operations-i](https://github.com/Kshitij-4832/Leetcode-solutions/tree/master/3612-process-string-with-special-operations-i) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/Kshitij-4832/Leetcode-solutions/tree/master/3867-sum-of-gcd-of-formed-pairs) |
+| [3894-traffic-signal-color](https://github.com/Kshitij-4832/Leetcode-solutions/tree/master/3894-traffic-signal-color) |
 ## Number Theory
 |  |
 | ------- |
@@ -506,6 +508,7 @@
 | [3612-process-string-with-special-operations-i](https://github.com/Kshitij-4832/Leetcode-solutions/tree/master/3612-process-string-with-special-operations-i) |
 | [3760-maximum-substrings-with-distinct-start](https://github.com/Kshitij-4832/Leetcode-solutions/tree/master/3760-maximum-substrings-with-distinct-start) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/Kshitij-4832/Leetcode-solutions/tree/master/3863-minimum-operations-to-sort-a-string) |
+| [3894-traffic-signal-color](https://github.com/Kshitij-4832/Leetcode-solutions/tree/master/3894-traffic-signal-color) |
 ## Brainteaser
 |  |
 | ------- |

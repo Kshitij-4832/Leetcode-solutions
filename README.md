@@ -102,6 +102,7 @@
 | [1732-find-the-highest-altitude](https://github.com/Kshitij-4832/Leetcode-solutions/tree/master/1732-find-the-highest-altitude) |
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/Kshitij-4832/Leetcode-solutions/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/Kshitij-4832/Leetcode-solutions/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
+| [1828-queries-on-number-of-points-inside-a-circle](https://github.com/Kshitij-4832/Leetcode-solutions/tree/master/1828-queries-on-number-of-points-inside-a-circle) |
 | [1833-maximum-ice-cream-bars](https://github.com/Kshitij-4832/Leetcode-solutions/tree/master/1833-maximum-ice-cream-bars) |
 | [1846-maximum-element-after-decreasing-and-rearranging](https://github.com/Kshitij-4832/Leetcode-solutions/tree/master/1846-maximum-element-after-decreasing-and-rearranging) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Kshitij-4832/Leetcode-solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
@@ -239,6 +240,7 @@
 | [1344-angle-between-hands-of-a-clock](https://github.com/Kshitij-4832/Leetcode-solutions/tree/master/1344-angle-between-hands-of-a-clock) |
 | [1401-circle-and-rectangle-overlapping](https://github.com/Kshitij-4832/Leetcode-solutions/tree/master/1401-circle-and-rectangle-overlapping) |
 | [1492-the-kth-factor-of-n](https://github.com/Kshitij-4832/Leetcode-solutions/tree/master/1492-the-kth-factor-of-n) |
+| [1828-queries-on-number-of-points-inside-a-circle](https://github.com/Kshitij-4832/Leetcode-solutions/tree/master/1828-queries-on-number-of-points-inside-a-circle) |
 | [1927-sum-game](https://github.com/Kshitij-4832/Leetcode-solutions/tree/master/1927-sum-game) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Kshitij-4832/Leetcode-solutions/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2221-find-triangular-sum-of-an-array](https://github.com/Kshitij-4832/Leetcode-solutions/tree/master/2221-find-triangular-sum-of-an-array) |
@@ -568,6 +570,7 @@
 | [0836-rectangle-overlap](https://github.com/Kshitij-4832/Leetcode-solutions/tree/master/0836-rectangle-overlap) |
 | [1232-check-if-it-is-a-straight-line](https://github.com/Kshitij-4832/Leetcode-solutions/tree/master/1232-check-if-it-is-a-straight-line) |
 | [1401-circle-and-rectangle-overlapping](https://github.com/Kshitij-4832/Leetcode-solutions/tree/master/1401-circle-and-rectangle-overlapping) |
+| [1828-queries-on-number-of-points-inside-a-circle](https://github.com/Kshitij-4832/Leetcode-solutions/tree/master/1828-queries-on-number-of-points-inside-a-circle) |
 ## Divide and Conquer
 |  |
 | ------- |

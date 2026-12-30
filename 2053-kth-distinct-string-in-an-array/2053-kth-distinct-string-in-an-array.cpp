@@ -2,7 +2,7 @@ class Solution {
 public:
     string kthDistinct(vector<string>& arr, int k) {
         int n = arr.size();
-        map<string, int> mpp;
+        unordered_map<string, int> mpp;
         for (int i = 0; i < n; i++) {
             mpp[arr[i]]++;
         }
@@ -14,7 +14,7 @@ public:
                 }
             }
         }
-        
+
         return "";
     }
 };

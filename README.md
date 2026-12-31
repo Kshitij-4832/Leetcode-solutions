@@ -917,4 +917,8 @@
 |  |
 | ------- |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/Kshitij-4832/Leetcode-solutions/tree/master/0230-kth-smallest-element-in-a-bst) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/Kshitij-4832/Leetcode-solutions/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
